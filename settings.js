@@ -68,12 +68,3 @@ global.primboncmd = 'https://telegra.ph/file/061a9fb8be8906952a605.jpg'
 global.islamiccmd = 'https://telegra.ph/file/23894e22bceef35c768de.jpg'
 global.ephoto360cmd = 'https://telegra.ph/file/216bcd11169a279e6f734.jpg'
 global.logocmd = 'https://telegra.ph/file/8e86e6d28bb9db3dea40b.jpg'
-
-
-let file = require.resolve(__filename)
-fs.watchFile(file, () => {
-	fs.unwatchFile(file)
-	console.log(chalk.redBright("Update 'config.js'"))
-	delete require.cache[file]
-	require(file)
-})
